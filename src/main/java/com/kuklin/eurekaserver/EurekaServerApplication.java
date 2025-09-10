@@ -1,4 +1,4 @@
-package com.kuklin.eureka_server;
+package com.kuklin.eurekaserver;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
